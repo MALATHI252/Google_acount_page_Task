@@ -1,6 +1,7 @@
 Google Account Page Task
 
 About the Project
+
 This project is a basic frontend webpage developed as part of a Web Development Internship task.
 
 The objective was to recreate the design of a Google Account creation page using HTML and CSS, based on a given reference image.
